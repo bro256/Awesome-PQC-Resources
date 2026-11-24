@@ -265,9 +265,12 @@ Government and regulator documents are under [Migration Guides and Strategies](#
 What is shipping in products and protocols. Libraries and code are under [Software, Tools, Libraries](#software-tools-libraries).
 
 ### Platforms, Services and Applications
+- [Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html). Microsoft. Nov 9, 2026.
 - [AWS Key Management Service now supports ML-KEM for post-quantum key encapsulation](https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/). AWS. Oct 26, 2026.
-- [Automatic Key Exchange for origins](https://blog.cloudflare.com/automatic-key-exchange-for-origins/). Cloudflare. Sep 2026.
+- [Bringing post-quantum cryptography to geographically fenced key management](https://blog.cloudflare.com/post-quantum-geo-key-manager/). Oct 23, 2026.
+- [Support for modern cryptographic algorithms in Workers](https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support/). Cloudflare. Oct 1, 2026.
 - [1.1.1.1 now supports post-quantum DNSSEC, all 2,420 bytes of it](https://blog.cloudflare.com/post-quantum-dnssec-1111/). Cloudflare. Sep 10, 2026.
+- [Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)](https://blog.cloudflare.com/automatic-key-exchange-for-origins/). Cloudflare. Sep 8, 2026.
 - [Post-quantum authentication to origins is now supported](https://blog.cloudflare.com/post-quantum-authentication-to-origins/). Cloudflare. Jul 29, 2026.
 - [New Windows Features to Secure Today's Data in a Post-Quantum World](https://techcommunity.microsoft.com/blog/microsoft-security-blog/new-windows-features-to-secure-today%E2%80%99s-data-in-a-post-quantum-world/4523370). Microsoft. Jun 2, 2026. Updated: Jul 14, 2026.
 - [What's new in post-quantum cryptography in RHEL 10.1](https://www.redhat.com/en/blog/whats-new-post-quantum-cryptography-rhel-101). Red Hat. Feb 4, 2026.
