@@ -319,6 +319,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [PQClean](https://github.com/PQClean/PQClean/)
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
+- [Tahsin](https://tahsin-pqc.github.io/tahsin/) - Browser-only PQC readiness tool for Gulf and Egypt organisations; scores scanner output and produces a migration plan. Osama Mohamed. Dec 1, 2026.
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
 
 ## Learning Resources
