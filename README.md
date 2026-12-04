@@ -57,6 +57,7 @@ Whether you're a **developer**, **researcher**, or **security architect**, this 
 - [HQC-KEM (Future FIPS 207)](https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption) - [Hamming Quasi-Cyclic](https://pqc-hqc.org/), a code-based backup for ML-KEM with different hardness assumptions. Selected Mar 11, 2025. NIST presented the planned standard as [FIPS 207: HQC-KEM](https://csrc.nist.gov/Presentations/2025/fips-207-hqc-kem) at its Sixth PQC Standardization Conference (Sep 25, 2025); no draft has been published yet (NIST targets a final standard in 2027).
 
 ### NIST Special Publications and Reports
+- [NIST Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security). NIST. Dec 3, 2026.
 - [NIST IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final). **Final** Oct 27, 2026 (Initial Public Draft was Nov 12, 2024). Quantum-vulnerable public-key algorithms deprecated after 2030 and disallowed after 2035; aligned with Executive Order 14412 and OMB M-26-15. ([NIST news](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography))
 - [NIST IR 8610, Status Report on the Second Round of the Additional Digital Signature Schemes](https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc). Nine candidates advance to Round 3: FAEST, HAWK, MAYO, MQOM, QR-UOV, SDitH, SNOVA, SQIsign, UOV. HAWK was withdrawn on Jul 29, 2026. May 14, 2026.
 - [NIST SP 800-230 (Initial Public Draft)](https://csrc.nist.gov/pubs/sp/800/230/ipd), Additional SLH-DSA Parameter Sets for Limited Signature Use Cases. Apr 13, 2026.
@@ -150,6 +151,7 @@ Drafts change quickly; check the datatracker for current status. Drafts that hav
 ## Migration Guides and Strategies
 
 ### Industry Roadmaps and Practitioner Guides
+- [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography). Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle. Dec 2, 2026.
 - [Post-quantum authentication: Why organizations should start testing certificate ecosystems now](https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/). Microsoft. Oct 8, 2026.
 - [Using AI to chart a course for our post-quantum migration](https://blog.cloudflare.com/ai-driven-cryptography-discovery/). Cloudflare. Sep 29, 2026.
 - [PQC in Plaintext: Google Cloud's post-quantum cryptography roadmap](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap/). Google. Aug 12, 2026.
@@ -182,6 +184,8 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 **US**
 - [NSA Post-Quantum Cryptography Resource Hub](https://www.nsa.gov/cybersecurity/post-quantum-cryptography-resource-hub/). NSA.
 - [NSA Post-Quantum Cybersecurity Resources](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cybersecurity-Resources/). NSA.
+- [CSA: Immediate Actions to Push Toward Post-Quantum](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF). NSA. Dec 2, 2026.
+- [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf). ONCD, NSA, CISA. Dec 2, 2026.
 - [Quantum Computing: Federal Actions Needed to Prepare for Emerging Cyber Threat (GAO-27-108740)](https://www.gao.gov/products/gao-27-108740). GAO. Oct 6, 2026. Reissued with revisions Oct 14, 2026.
 - [Quantum Cryptographic Solutions are Limited Compared to Post-Quantum Algorithms](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/Article-Display/Article/4616320/quantum-cryptographic-solutions-are-limited-compared-to-post-quantum-algorithms/). NSA. Oct 1, 2026.
 - [OMB M-26-15: Execution of the Migration to Post-Quantum Cryptography](https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf). OMB. Jun 24, 2026.
@@ -191,6 +195,8 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 - [CISA: Quantum-Readiness: Migration to Post-Quantum Cryptography](https://www.cisa.gov/sites/default/files/2023-08/Quantum%20Readiness_Final_CLEAR_508c%20%283%29.pdf). Aug 2023.
 
 **United Kingdom**
+- [Cryptographic agility: part of your PQC migration](https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration). National Cyber Security Centre (UK). Dec 3, 2026.
+- [NCSC statement on recent post-quantum cryptography research](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research). National Cyber Security Centre (UK). Dec 1, 2026.
 - [Using TLS to protect data](https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data) - updated with recommended post-quantum TLS configurations ([announcement](https://www.ncsc.gov.uk/sites/default/files/2026-10/Post-quantum-updates-to-our-TLS-guidance.pdf)). National Cyber Security Centre (UK). Oct 15, 2026.
 - [Post-quantum cryptography (PQC) migration workshop report](https://www.ncsc.gov.uk/blogs/post-quantum-cryptography-pqc-migration-workshop-report). National Cyber Security Centre (UK). Jul 22, 2026.
 - [Perspectives on the plan for PQC transition](https://www.gov.uk/government/publications/perspectives-on-the-plan-for-pqc-transition). GOV UK. Nov 27, 2025.
@@ -208,6 +214,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 - [ANSSI: Post-quantum cryptography topic page](https://cyber.gouv.fr/en/technological-and-cybersecurity-challenges/post-quantum-cryptography/) - ANSSI's stance, recommendations and full publication list.
 
 **Australia**
+- [AI and the future of cryptography](https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography). Australian Signals Directorate. Dec 2026.
 - [Post-quantum questions to ask your vendors: Evaluating third-party readiness for post-quantum cryptography](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors). Australian Signals Directorate, with CISA and NSA. Updated Nov 4, 2026 (first published Jul 2026).
 - [Planning for post-quantum cryptography](https://www.cyber.gov.au/business-government/secure-design/quantum/planning-for-post-quantum-cryptography) - ASD's LATICE transition framework. Australian Signals Directorate.
 - [Guidelines for Cryptography](https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism/cyber-security-guidelines/guidelines-cryptography). Australian Signals Directorate. Dec 12, 2024.
@@ -239,6 +246,9 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 ## Research and Publications
 Government and regulator documents are under [Migration Guides and Strategies](#migration-guides-and-strategies); NIST documents are under [NIST](#nist).
 
+- [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/). Cloudflare. Dec 1, 2026. Updated Dec 3, 2026.
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/). Cryptography Incident Review Group (CIRG). Nov 30, 2026.
+- [Four papers on lattices: a Lean 4 formalization](https://github.com/anthropics/formal-math/tree/main/lattices). Anthropic. Nov 30, 2026.
 - [Post-Quantum Authentication: Lessons from Prague](https://www.ietf.org/blog/iab-pq-workshop-impressions/) - co-chairs' first impressions from the IAB workshop on post-quantum authentication, ahead of the full report. IAB. Nov 12, 2026.
 - [The post-quantum future of web privacy](https://blog.cloudflare.com/vole-mole/). Cloudflare. Nov 6, 2026.
 - [Discovering cryptographic weaknesses with Claude](https://www.anthropic.com/research/discovering-cryptographic-weaknesses). Anthropic. Jul 28, 2026. The reported HAWK flaw led to HAWK's withdrawal from NIST's Round 3.
@@ -267,7 +277,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 ### Platforms, Services and Applications
 - [Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html). Microsoft. Nov 9, 2026.
 - [AWS Key Management Service now supports ML-KEM for post-quantum key encapsulation](https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/). AWS. Oct 26, 2026.
-- [Bringing post-quantum cryptography to geographically fenced key management](https://blog.cloudflare.com/post-quantum-geo-key-manager/). Oct 23, 2026.
+- [Bringing post-quantum cryptography to geographically fenced key management](https://blog.cloudflare.com/post-quantum-geo-key-manager/). Cloudflare. Oct 23, 2026.
 - [Support for modern cryptographic algorithms in Workers](https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support/). Cloudflare. Oct 1, 2026.
 - [1.1.1.1 now supports post-quantum DNSSEC, all 2,420 bytes of it](https://blog.cloudflare.com/post-quantum-dnssec-1111/). Cloudflare. Sep 10, 2026.
 - [Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)](https://blog.cloudflare.com/automatic-key-exchange-for-origins/). Cloudflare. Sep 8, 2026.
@@ -294,6 +304,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [Protecting Chrome Traffic with Hybrid Kyber KEM](https://blog.chromium.org/2023/08/protecting-chrome-traffic-with-hybrid.html). Google. Aug 10, 2023.
 
 ### Certificates and Web PKI
+- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/). Google. Dec 3, 2026.
 - [Let's Encrypt: the path to post-quantum certificates](https://letsencrypt.org/2026/06/03/pq-certs.html). Let's Encrypt. Jun 3, 2026.
 - [Cultivating a robust and efficient quantum-safe HTTPS](https://blog.google/security/cultivating-a-robust-and-efficient-quantum-safe-https/) - Chrome's Merkle Tree Certificates program and planned quantum-resistant root store. Google. Feb 27, 2026.
 - [Chrome: Post-Quantum HTTPS Authentication Roadmap](https://www.chromium.org/Home/chromium-security/post-quantum-auth-roadmap/). Chromium.
@@ -310,6 +321,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [IETF PQUIP working group](https://datatracker.ietf.org/wg/pquip/about/)
 - [Post-Quantum Cryptography Coalition](https://pqcc.org/)
 - [IACR ePrint Archive](https://eprint.iacr.org/)
+- [Cryptography Incident Review Group (CIRG)](https://cirg.org/)
 
 ## Software, Tools, Libraries
 - [Botan](https://botan.randombit.net/)
