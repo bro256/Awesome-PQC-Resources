@@ -275,6 +275,7 @@ Government and regulator documents are under [Migration Guides and Strategies](#
 What is shipping in products and protocols. Libraries and code are under [Software, Tools, Libraries](#software-tools-libraries).
 
 ### Platforms, Services and Applications
+- [ML-DSA-44 spending paths in Blackcoin-Dev Core v30.1.7](https://github.com/Blackcoin-Dev/Blackcoin/blob/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/src/crypto/mldsa.cpp). Blackcoin-Dev. Nov 28, 2026. [Wallet tests](https://github.com/Blackcoin-Dev/Blackcoin/blob/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/test/functional/wallet_quantum_ordinary_payments.py) cover payments from migrated outputs.
 - [Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html). Microsoft. Nov 9, 2026.
 - [AWS Key Management Service now supports ML-KEM for post-quantum key encapsulation](https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/). AWS. Oct 26, 2026.
 - [Bringing post-quantum cryptography to geographically fenced key management](https://blog.cloudflare.com/post-quantum-geo-key-manager/). Cloudflare. Oct 23, 2026.
