@@ -332,6 +332,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
+- [QuantumVault](https://github.com/spleyapp/quantum-vault-mcp) - Open-source (MIT) read-only CLI, MCP server, and client-side browser auditor ([web scanner](https://spleyapp.github.io/quantum-vault/)) for OpenSSH (`mlkem768x25519-sha256`), Nginx TLS (`X25519MLKEM768`), JWT `ES256`, and exposed Bitcoin/EVM/Solana public keys
 
 ## Learning Resources
 
