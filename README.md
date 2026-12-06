@@ -151,7 +151,8 @@ Drafts change quickly; check the datatracker for current status. Drafts that hav
 ## Migration Guides and Strategies
 
 ### Industry Roadmaps and Practitioner Guides
-- [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography). Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle. Dec 2, 2026.
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography). Anthropic, OpenAI. Dec 5, 2026.
+- [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography). Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle. Dec 2, 2026.
 - [Post-quantum authentication: Why organizations should start testing certificate ecosystems now](https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/). Microsoft. Oct 8, 2026.
 - [Using AI to chart a course for our post-quantum migration](https://blog.cloudflare.com/ai-driven-cryptography-discovery/). Cloudflare. Sep 29, 2026.
 - [PQC in Plaintext: Google Cloud's post-quantum cryptography roadmap](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap/). Google. Aug 12, 2026.
@@ -246,6 +247,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 ## Research and Publications
 Government and regulator documents are under [Migration Guides and Strategies](#migration-guides-and-strategies); NIST documents are under [NIST](#nist).
 
+- [NSA Urging Rapid Transition to Post-Quantum Cryptography](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html). Bruce Schneier. Dec 3, 2026.
 - [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/). Cloudflare. Dec 1, 2026. Updated Dec 3, 2026.
 - [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/). Cryptography Incident Review Group (CIRG). Nov 30, 2026.
 - [Four papers on lattices: a Lean 4 formalization](https://github.com/anthropics/formal-math/tree/main/lattices). Anthropic. Nov 30, 2026.
