@@ -248,6 +248,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 Government and regulator documents are under [Migration Guides and Strategies](#migration-guides-and-strategies); NIST documents are under [NIST](#nist).
 
 - [NSA Urging Rapid Transition to Post-Quantum Cryptography](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html). Bruce Schneier. Dec 3, 2026.
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/). Filippo Valsorda. Dec 2, 2026.
 - [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/). Cloudflare. Dec 1, 2026. Updated Dec 3, 2026.
 - [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/). Cryptography Incident Review Group (CIRG). Nov 30, 2026.
 - [Four papers on lattices: a Lean 4 formalization](https://github.com/anthropics/formal-math/tree/main/lattices). Anthropic. Nov 30, 2026.
@@ -277,6 +278,7 @@ Government and regulator documents are under [Migration Guides and Strategies](#
 What is shipping in products and protocols. Libraries and code are under [Software, Tools, Libraries](#software-tools-libraries).
 
 ### Platforms, Services and Applications
+- [Accelerating our post-quantum transition](https://blog.mozilla.org/en/mozilla/post-quantum-transition/). Mozilla. Dec 3, 2026.
 - [Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html). Microsoft. Nov 9, 2026.
 - [AWS Key Management Service now supports ML-KEM for post-quantum key encapsulation](https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/). AWS. Oct 26, 2026.
 - [Bringing post-quantum cryptography to geographically fenced key management](https://blog.cloudflare.com/post-quantum-geo-key-manager/). Cloudflare. Oct 23, 2026.
@@ -307,6 +309,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 
 ### Certificates and Web PKI
 - [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/). Google. Dec 3, 2026.
+- [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms.html). Let's Encrypt. Dec 3, 2026.
 - [Let's Encrypt: the path to post-quantum certificates](https://letsencrypt.org/2026/06/03/pq-certs.html). Let's Encrypt. Jun 3, 2026.
 - [Cultivating a robust and efficient quantum-safe HTTPS](https://blog.google/security/cultivating-a-robust-and-efficient-quantum-safe-https/) - Chrome's Merkle Tree Certificates program and planned quantum-resistant root store. Google. Feb 27, 2026.
 - [Chrome: Post-Quantum HTTPS Authentication Roadmap](https://www.chromium.org/Home/chromium-security/post-quantum-auth-roadmap/). Chromium.
