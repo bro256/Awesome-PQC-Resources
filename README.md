@@ -329,6 +329,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [OpenSSL](https://openssl-library.org/)
 - [Open Quantum Safe](https://openquantumsafe.org/)
 - [PQClean](https://github.com/PQClean/PQClean/)
+- [Q-Crypto](https://github.com/Quantova/Q-Crypto) from scratch Rust implementation of ML-KEM, ML-DSA and SLH-DSA, tested against the NIST ACVP vectors
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
