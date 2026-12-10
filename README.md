@@ -337,6 +337,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
+- [Post-Quantum Ready](https://github.com/nirholas/post-quantum-ready) - Open-source (MIT) scanner that grades any website over a live TLS 1.3 handshake: hybrid ML-KEM key exchange, server PQ preference, CNSA 2.0 groups, P-256 CA distrust and certificate lifetimes; web, CLI and MCP server
 
 ## Learning Resources
 
