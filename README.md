@@ -152,6 +152,7 @@ Drafts change quickly; check the datatracker for current status. Drafts that hav
 
 ### Industry Roadmaps and Practitioner Guides
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography). Anthropic, OpenAI. Dec 5, 2026.
+- [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/). Cloudflare. Dec 3, 2026.
 - [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography). Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle. Dec 2, 2026.
 - [Post-quantum authentication: Why organizations should start testing certificate ecosystems now](https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/). Microsoft. Oct 8, 2026.
 - [Using AI to chart a course for our post-quantum migration](https://blog.cloudflare.com/ai-driven-cryptography-discovery/). Cloudflare. Sep 29, 2026.
@@ -197,6 +198,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 
 **United Kingdom**
 - [Cryptographic agility: part of your PQC migration](https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration). National Cyber Security Centre (UK). Dec 3, 2026.
+- [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography). National Cyber Security Centre (UK). Dec 2, 2026.
 - [NCSC statement on recent post-quantum cryptography research](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research). National Cyber Security Centre (UK). Dec 1, 2026.
 - [Using TLS to protect data](https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data) - updated with recommended post-quantum TLS configurations ([announcement](https://www.ncsc.gov.uk/sites/default/files/2026-10/Post-quantum-updates-to-our-TLS-guidance.pdf)). National Cyber Security Centre (UK). Oct 15, 2026.
 - [Post-quantum cryptography (PQC) migration workshop report](https://www.ncsc.gov.uk/blogs/post-quantum-cryptography-pqc-migration-workshop-report). National Cyber Security Centre (UK). Jul 22, 2026.
@@ -221,6 +223,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 - [Guidelines for Cryptography](https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism/cyber-security-guidelines/guidelines-cryptography). Australian Signals Directorate. Dec 12, 2024.
 
 **Canada**
+- [Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats](https://cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats). Canadian Centre for Cyber Security. Dec 5, 2026.
 - [Guidance on securely configuring network protocols](https://www.cyber.gc.ca/en/guidance/guidance-securely-configuring-network-protocols-itsp40062). Canadian Centre for Cyber Security. Jan 2025.
 - [Roadmap for the migration to post-quantum cryptography for the Government of Canada (ITSM.40.001)](https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001). Canadian Centre for Cyber Security.
 
@@ -308,6 +311,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [Protecting Chrome Traffic with Hybrid Kyber KEM](https://blog.chromium.org/2023/08/protecting-chrome-traffic-with-hybrid.html). Google. Aug 10, 2023.
 
 ### Certificates and Web PKI
+- [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/). Microsoft. Dec 4, 2026.
 - [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/). Google. Dec 3, 2026.
 - [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms.html). Let's Encrypt. Dec 3, 2026.
 - [Let's Encrypt: the path to post-quantum certificates](https://letsencrypt.org/2026/06/03/pq-certs.html). Let's Encrypt. Jun 3, 2026.
