@@ -341,6 +341,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
+- [Vestige](https://github.com/samvallad33/vestige) - Open-source Rust safety kernel and causal proof OS for AI coding agents whose `strata-crypto` crate implements `fips204` NIST ML-DSA post-quantum hybrid envelopes alongside Ed25519 signatures and BLAKE3 Merkle Mountain Range inclusion proofs for tamper-evident audit receipts
 
 ## Learning Resources
 
