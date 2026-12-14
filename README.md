@@ -250,6 +250,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 ## Research and Publications
 Government and regulator documents are under [Migration Guides and Strategies](#migration-guides-and-strategies); NIST documents are under [NIST](#nist).
 
+- [State of Cryptography in Open-Source Software, December 2026](https://opencbom.com/articles/state-of-cryptography-2026-12/). Cryptographic evidence in 102,140 open-source packages across six registries; open data, DOI 10.5281/zenodo.25196343. Simon Pettersen Nguyen, opencbom. Dec 14, 2026.
 - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/). Cryptography researchers. Dec 11, 2026.
 - [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694). Google Quantum AI. Dec 8, 2026.
 - [NSA Urging Rapid Transition to Post-Quantum Cryptography](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html). Bruce Schneier. Dec 3, 2026.
