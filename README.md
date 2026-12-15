@@ -250,6 +250,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 ## Research and Publications
 Government and regulator documents are under [Migration Guides and Strategies](#migration-guides-and-strategies); NIST documents are under [NIST](#nist).
 
+- [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html). D. J. Bernstein, T. Lange. Dec 14, 2026.
 - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/). Cryptography researchers. Dec 11, 2026.
 - [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694). Google Quantum AI. Dec 8, 2026.
 - [NSA Urging Rapid Transition to Post-Quantum Cryptography](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html). Bruce Schneier. Dec 3, 2026.
@@ -283,6 +284,7 @@ Government and regulator documents are under [Migration Guides and Strategies](#
 What is shipping in products and protocols. Libraries and code are under [Software, Tools, Libraries](#software-tools-libraries).
 
 ### Platforms, Services and Applications
+- [Post-quantum security on Android: From hardware to applications](https://blog.google/security/post-quantum-security-on-android/). Google. Dec 10, 2026.
 - [Accelerating our post-quantum transition](https://blog.mozilla.org/en/mozilla/post-quantum-transition/). Mozilla. Dec 3, 2026.
 - [Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html). Microsoft. Nov 9, 2026.
 - [AWS Key Management Service now supports ML-KEM for post-quantum key encapsulation](https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/). AWS. Oct 26, 2026.
@@ -313,6 +315,8 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [Protecting Chrome Traffic with Hybrid Kyber KEM](https://blog.chromium.org/2023/08/protecting-chrome-traffic-with-hybrid.html). Google. Aug 10, 2023.
 
 ### Certificates and Web PKI
+- [Mozilla's PQ Transition and Intent to Distrust P-256 CA Certificates for TLS in Firefox on March 15, 2027](https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/Hz2eddjL68c). Mozilla. Dec 10, 2026.
+- [Apple Root Program Policy, Version 2.1](https://github.com/apple/apple-root-program/blob/main/policy.md). Apple. Dec 10, 2026.
 - [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/). Microsoft. Dec 4, 2026.
 - [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/). Google. Dec 3, 2026.
 - [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms.html). Let's Encrypt. Dec 3, 2026.
