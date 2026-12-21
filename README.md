@@ -344,6 +344,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [OpenSSL](https://openssl-library.org/)
 - [Open Quantum Safe](https://openquantumsafe.org/)
 - [PQClean](https://github.com/PQClean/PQClean/)
+- [pq-doctor](https://github.com/fakiolinho/pq-doctor) - Post-quantum readiness auditor for hosts, TLS/SSH endpoints, container images, Kubernetes, cloud configs, packet captures and mobile apps; emits CycloneDX 1.6 CBOMs and signed attestations. fakiolinho. December 21, 2026.
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
