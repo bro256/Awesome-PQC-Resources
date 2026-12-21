@@ -347,6 +347,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [CIRCL](https://github.com/cloudflare/circl)
 - [OpenSSL](https://openssl-library.org/)
 - [Open Quantum Safe](https://openquantumsafe.org/)
+- [pqaudit](https://github.com/techwithshadab/pqaudit) - Post-quantum readiness auditor: scans source, dependencies, certificates and IaC, probes live TLS 1.3 and SSHv2 endpoints, and outputs CycloneDX 1.6 CBOM and SARIF. Apache-2.0, Python standard library only. Shadab Hussain. Dec 2026.
 - [PQClean](https://github.com/PQClean/PQClean/)
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
