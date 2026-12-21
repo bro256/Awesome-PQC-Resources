@@ -151,6 +151,8 @@ Drafts change quickly; check the datatracker for current status. Drafts that hav
 ## Migration Guides and Strategies
 
 ### Industry Roadmaps and Practitioner Guides
+- [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/). Microsoft. Dec 18, 2026.
+- [Accelerating PQC migration on AWS](https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/). AWS. Dec 16, 2026.
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography). Anthropic, OpenAI. Dec 5, 2026.
 - [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/). Cloudflare. Dec 3, 2026.
 - [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography). Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle. Dec 2, 2026.
@@ -232,6 +234,8 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 - [CCN Recommendations for a safe post-quantum transition](https://www.ccn.cni.es/index.php/es/docman/documentos-publicos/boletines-pytec/499-ccn-tec-009-recomendaciones-transicion-postcuantica-segura-english/file). Spain.
 
 ### Sector Guidance (Finance, Telecom)
+- [GSMA Post Quantum Telco Network Taskforce statement on recent cryptographic developments](https://www.gsma.com/solutions-and-impact/technologies/security/general/gsma-pqtn-statement-on-recent-cryptographic-developments/). GSMA. Dec 17, 2026.
+- [Bank resilience in the age of AI and emerging risks to cryptography](https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html). European Central Bank. Dec 9, 2026.
 - [5G Telecommunication PQC Migration Playbook](https://atis.org/resources/5g-telecommunication-pqc-migration-playbook/) - planning, prioritizing and executing the migration for telecom operators ([press release](https://atis.org/press-releases/atis-releases-5g-telecommunication-pqc-migration-playbook-a-major-planning-and-execution-guide-for-the-transition-to-post-quantum-cryptography/)). ATIS. Nov 18, 2026.
 - [Prioritising post-quantum cryptography migration activities in financial services](https://www.europol.europa.eu/publications-events/publications/prioritising-post-quantum-cryptography-migration-activities-in-financial-services). Europol. Sep 3, 2026.
 - [G7 Cyber Expert Group Statement on Advancing a Coordinated Roadmap for the Transition to Post-Quantum Cryptography in the Financial Sector](https://www.gov.uk/government/publications/advancing-a-coordinated-roadmap-for-the-transition-to-post-quantum-cryptography-in-the-financial-sector). G7 CEG. Jan 13, 2026.
