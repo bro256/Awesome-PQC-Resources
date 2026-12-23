@@ -256,6 +256,7 @@ Government and regulator documents are under [Migration Guides and Strategies](#
 
 - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html). D. J. Bernstein, T. Lange. Dec 14, 2026.
 - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/). Cryptography researchers. Dec 11, 2026.
+- [BIP 363: SHRINCS - a hash-based semi-stateful signature scheme](https://github.com/bitcoin/bips/pull/2407) - Draft BIP proposing a hash-based signature scheme for Bitcoin, open for community review. Bitcoin BIPs working group. Dec 10, 2026.
 - [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694). Google Quantum AI. Dec 8, 2026.
 - [NSA Urging Rapid Transition to Post-Quantum Cryptography](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html). Bruce Schneier. Dec 3, 2026.
 - [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/). Filippo Valsorda. Dec 2, 2026.
