@@ -156,6 +156,7 @@ Drafts change quickly; check the datatracker for current status. Drafts that hav
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography). Anthropic, OpenAI. Dec 5, 2026.
 - [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/). Cloudflare. Dec 3, 2026.
 - [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography). Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle. Dec 2, 2026.
+- [Harvest now, decrypt later: the quantum attack that starts before the computer exists](https://blog.trstctl.com/harvest-now-decrypt-later) - Shows how a TLS configuration can disable hybrid key exchange and how to check for support with OpenSSL. Shankar, ctlplne studio. Oct 22, 2026.
 - [Post-quantum authentication: Why organizations should start testing certificate ecosystems now](https://www.microsoft.com/en-us/security/blog/2026/10/08/post-quantum-authentication-why-organizations-should-start-testing-certificate-ecosystems-now/). Microsoft. Oct 8, 2026.
 - [Using AI to chart a course for our post-quantum migration](https://blog.cloudflare.com/ai-driven-cryptography-discovery/). Cloudflare. Sep 29, 2026.
 - [PQC in Plaintext: Google Cloud's post-quantum cryptography roadmap](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap/). Google. Aug 12, 2026.
