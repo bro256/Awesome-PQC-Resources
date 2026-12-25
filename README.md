@@ -351,6 +351,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
+- [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - Open-source zero-dependency MCP server implementing NIST FIPS 203 (ML-KEM-768) and FIPS 204 (ML-DSA-65) post-quantum HTTP 402 agent settlement and spend-policy guardrails. NyxSynth. Dec 25, 2026.
 
 ## Learning Resources
 
