@@ -341,6 +341,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [Post-Quantum Cryptography Coalition](https://pqcc.org/)
 - [IACR ePrint Archive](https://eprint.iacr.org/)
 - [Cryptography Incident Review Group (CIRG)](https://cirg.org/)
+- [QuantumCrypto.dev](https://www.quantumcrypto.dev/) - Open CC BY 4.0 post-quantum readiness tracker covering 128 cryptocurrencies, 71 wallets, global government/browser PQC deadlines (2024–2035), reproducible mainnet PQ signature proofs, and daily OpenSSL 3.5+ TLS & P-256 CA scans across 150 crypto web and API/RPC endpoints. QuantumCrypto.dev.
 
 ## Software, Tools, Libraries
 - [Botan](https://botan.randombit.net/)
