@@ -351,6 +351,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
+- [tls-xray](https://github.com/ionix-labs/tls-xray) - Zero-plaintext Linux eBPF engine for auditing live TLS/QUIC post-quantum key exchange, silent PQC downgrades, CA/B SC-081v3 certificate compliance, and CycloneDX 1.6/1.7 CBOM generation. Ionix Labs. December 27, 2026.
 
 ## Learning Resources
 
