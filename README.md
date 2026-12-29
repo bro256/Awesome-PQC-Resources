@@ -348,6 +348,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [OpenSSL](https://openssl-library.org/)
 - [Open Quantum Safe](https://openquantumsafe.org/)
 - [PQClean](https://github.com/PQClean/PQClean/)
+- [Rewrap](https://github.com/miteshpant/rewrap) - Free cryptographic inventory and migration tool: finds quantum-vulnerable cryptography in files, endpoints, code, Kubernetes and cloud accounts, exports CycloneDX CBOMs, and re-encrypts stored data to hybrid X25519 + ML-KEM-768. Source-available (FSL-1.1, Apache-2.0 after two years). Mitesh Pant. December 25, 2026.
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
