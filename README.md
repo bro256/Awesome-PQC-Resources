@@ -348,6 +348,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [OpenSSL](https://openssl-library.org/)
 - [Open Quantum Safe](https://openquantumsafe.org/)
 - [PQClean](https://github.com/PQClean/PQClean/)
+- [voidly-verify](https://github.com/voidly-ai/voidly-verify) - Zero-dependency Python CLI that probes TLS 1.3 endpoints for a hybrid X25519MLKEM768 key exchange via `openssl s_client`, with JSON output and a `--fail-on-classical` CI gate. Voidly (AI Analytics LLC). Dec 29, 2026.
 - [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
 - [wolfSSL](https://www.wolfssl.com/)
 - [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
