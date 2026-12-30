@@ -345,12 +345,11 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 ## Software, Tools, Libraries
 - [Botan](https://botan.randombit.net/)
 - [CIRCL](https://github.com/cloudflare/circl)
-- [OpenSSL](https://openssl-library.org/)
 - [Open Quantum Safe](https://openquantumsafe.org/)
+- [OpenSSL](https://openssl-library.org/)
 - [PQClean](https://github.com/PQClean/PQClean/)
-- [wolfCrypt](https://www.wolfssl.com/products/wolfcrypt/)
-- [wolfSSL](https://www.wolfssl.com/)
-- [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/) - Firefox extension showing whether a site's TLS key exchange is traditional, hybrid post-quantum (PQ/T) or pure post-quantum
+- [TLSView](https://addons.mozilla.org/firefox/addon/tlsview/)
+- [wolfSSL](https://github.com/wolfSSL/wolfssl)
 
 ## Learning Resources
 
@@ -360,11 +359,11 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [SLH-DSA (SPHINCS+)](https://asecuritysite.com/slh_dsa/)
 
 **Library / toolkit demos - Prof Bill Buchanan / ASecuritySite**
-- [Liboqs](https://asecuritysite.com/liboqs/)
-- [wolfCrypt](https://asecuritysite.com/wolfcrypt/)
-- [OpenSSL](https://asecuritysite.com/c_code/)
-- [CIRCL](https://asecuritysite.com/circl/)
 - [Botan 3](https://asecuritysite.com/botan3/)
+- [CIRCL](https://asecuritysite.com/circl/)
+- [Liboqs](https://asecuritysite.com/liboqs/)
+- [OpenSSL](https://asecuritysite.com/c_code/)
+- [wolfCrypt](https://asecuritysite.com/wolfcrypt/)
 
 ## Talks and Videos
 - [OpenSSL Conference](https://www.youtube.com/@OpenSSLConference)
