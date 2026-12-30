@@ -372,26 +372,29 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
  
 ## Contributions
 
-We welcome and encourage contributions!
-This project thrives on community input - from researchers, engineers, and enthusiasts alike.
+Contributions are welcome, from researchers, engineers and practitioners alike. To keep the list useful, every addition is reviewed against the criteria below.
 
-### How to Contribute
-1. **Check for duplicates** - ensure the resource isn’t already listed.
-2. **Use credible sources** - academic papers, official standards, recognized organizations, established projects, or trusted industry publications.
-3. **Prefer established resources** - resources should have a meaningful track record, community recognition, or independent validation.
-4. **No commercial products or services** - this repository is intended for community resources, standards, research, tools, and open-source projects, rather than commercial products or services.
-5. **Provide full references** - include title, author/organization, date (if available), and a working link.
-6. **Keep it relevant** - focus on post-quantum cryptography and quantum-safe security.
+### Scope
+- **Post-quantum cryptography and quantum-safe security only.** Standards, migration guidance, research, implementations and tooling.
+- **Cryptocurrency and blockchain resources are currently out of scope.** This includes coins, wallets, chain upgrade proposals and related trackers.
+- **No products or paid services.** Open-source projects maintained by companies are welcome. Product pages, sales material and vendor blog posts are not.
 
-### Contribution Examples
-- Add new **publications, events, or standards**.
-- Suggest **tools, libraries, or implementations**.
-- Report **outdated or broken links**.
-- Improve **organization or categorization** of resources.
+### Criteria
+1. **Check for duplicates.** Make sure the resource is not already listed.
+2. **Use primary and credible sources.** Standards bodies, government agencies, academic papers, recognized organizations and established open-source projects.
+3. **Software must be established.** Tools, libraries and other projects must:
+   - have at least 6 months of public history and active maintenance;
+   - show community adoption, such as at least 100 GitHub stars or 20 forks, or comparable adoption elsewhere (package downloads, add-on users, independent references);
+   - use an OSI-approved open-source license.
+4. **No self-promotion of new work.** Projects, posts and pages submitted by their own authors are considered only if they already meet the criteria above.
 
 ### How to Submit
-- **Pull Requests (preferred):** Add your resource directly to the right section.
-- **Issues:** If you’re unsure where something fits, open an issue with details.
+- **Pull requests (preferred):** add the resource to the right section, following the format below.
+- **Issues:** if you are unsure where something fits, open an issue with the link and a short explanation.
+- **Corrections:** reports of broken links, outdated status or wrong dates are always welcome.
 
-Please use this format when adding resources:
-- [Title](URL) - Short description. Organization/Author. Month Day, Year.
+### Format
+- Publications, standards and guidance: `- [Title](URL). Organization. Mon DD, YYYY.`
+- Software, tools and libraries: `- [Name](URL)`
+
+Do not add descriptions. Dated sections are sorted newest first.
