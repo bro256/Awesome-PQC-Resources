@@ -324,8 +324,10 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [Mozilla's PQ Transition and Intent to Distrust P-256 CA Certificates for TLS in Firefox on March 15, 2027](https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/Hz2eddjL68c). Mozilla. Dec 10, 2026.
 - [Apple Root Program Policy, Version 2.1](https://github.com/apple/apple-root-program/blob/main/policy.md). Apple. Dec 10, 2026.
 - [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/). Microsoft. Dec 4, 2026.
+- [Microsoft to Remove Trust in ECDSA P-256 Root Certificates](https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md#microsoft-to-remove-trust-in-ecdsa-p-256-root-certificates). Microsoft. Dec 4, 2026.
 - [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/). Google. Dec 3, 2026.
 - [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms.html). Let's Encrypt. Dec 3, 2026.
+- [Microsoft Launches Post-Quantum Cryptography TLS Pilot Roots](https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md#microsoft-launches-post-quantum-cryptography-tls-pilot-roots). Microsoft. Aug 27, 2026.
 - [Let's Encrypt: the path to post-quantum certificates](https://letsencrypt.org/2026/06/03/pq-certs.html). Let's Encrypt. Jun 3, 2026.
 - [Cultivating a robust and efficient quantum-safe HTTPS](https://blog.google/security/cultivating-a-robust-and-efficient-quantum-safe-https/) - Chrome's Merkle Tree Certificates program and planned quantum-resistant root store. Google. Feb 27, 2026.
 - [Chrome: Post-Quantum HTTPS Authentication Roadmap](https://www.chromium.org/Home/chromium-security/post-quantum-auth-roadmap/). Chromium.
