@@ -199,6 +199,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 - [CISA: Quantum-Readiness: Migration to Post-Quantum Cryptography](https://www.cisa.gov/sites/default/files/2023-08/Quantum%20Readiness_Final_CLEAR_508c%20%283%29.pdf). Aug 2023.
 
 **United Kingdom**
+- [Supporting the UK through the migration to post-quantum cryptography](https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography). National Cyber Security Centre (UK). Dec 16, 2026.
 - [Cryptographic agility: part of your PQC migration](https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration). National Cyber Security Centre (UK). Dec 3, 2026.
 - [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography). National Cyber Security Centre (UK). Dec 2, 2026.
 - [NCSC statement on recent post-quantum cryptography research](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research). National Cyber Security Centre (UK). Dec 1, 2026.
@@ -254,6 +255,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 ## Research and Publications
 Government and regulator documents are under [Migration Guides and Strategies](#migration-guides-and-strategies); NIST documents are under [NIST](#nist).
 
+- [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html). Peter Gutmann. Dec 19, 2026.
 - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html). D. J. Bernstein, T. Lange. Dec 14, 2026.
 - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/). Cryptography researchers. Dec 11, 2026.
 - [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694). Google Quantum AI. Dec 8, 2026.
