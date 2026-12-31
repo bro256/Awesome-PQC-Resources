@@ -57,8 +57,9 @@ Whether you're a **developer**, **researcher**, or **security architect**, this 
 - [HQC-KEM (Future FIPS 207)](https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption) - [Hamming Quasi-Cyclic](https://pqc-hqc.org/), a code-based backup for ML-KEM with different hardness assumptions. Selected Mar 11, 2025. NIST presented the planned standard as [FIPS 207: HQC-KEM](https://csrc.nist.gov/Presentations/2025/fips-207-hqc-kem) at its Sixth PQC Standardization Conference (Sep 25, 2025); no draft has been published yet (NIST targets a final standard in 2027).
 
 ### NIST Special Publications and Reports
+- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions). NIST. Dec 30, 2026.
 - [NIST Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security). NIST. Dec 3, 2026.
-- [NIST IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final). **Final** Oct 27, 2026 (Initial Public Draft was Nov 12, 2024). Quantum-vulnerable public-key algorithms deprecated after 2030 and disallowed after 2035; aligned with Executive Order 14412 and OMB M-26-15. ([NIST news](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography))
+- [NIST IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final). **Final** Oct 27, 2026 (Initial Public Draft was Nov 12, 2024). Its transition dates were superseded on Dec 30, 2026 by [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions). ([NIST news](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography))
 - [NIST IR 8610, Status Report on the Second Round of the Additional Digital Signature Schemes](https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc). Nine candidates advance to Round 3: FAEST, HAWK, MAYO, MQOM, QR-UOV, SDitH, SNOVA, SQIsign, UOV. HAWK was withdrawn on Jul 29, 2026. May 14, 2026.
 - [NIST SP 800-230 (Initial Public Draft)](https://csrc.nist.gov/pubs/sp/800/230/ipd), Additional SLH-DSA Parameter Sets for Limited Signature Use Cases. Apr 13, 2026.
 - [NIST CSWP 39, Considerations for Achieving Crypto Agility: Strategies and Practices](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final). Final Dec 19, 2025; updated Jun 29, 2026.
@@ -188,6 +189,7 @@ Grouped by region; newest first. NIST publications are under [NIST](#nist).
 **US**
 - [NSA Post-Quantum Cryptography Resource Hub](https://www.nsa.gov/cybersecurity/post-quantum-cryptography-resource-hub/). NSA.
 - [NSA Post-Quantum Cybersecurity Resources](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cybersecurity-Resources/). NSA.
+- [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography). ODNI, ONCD, NSA, CISA, NIST. Dec 30, 2026.
 - [CSA: Immediate Actions to Push Toward Post-Quantum](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF). NSA. Dec 2, 2026.
 - [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf). ONCD, NSA, CISA. Dec 2, 2026.
 - [Quantum Computing: Federal Actions Needed to Prepare for Emerging Cyber Threat (GAO-27-108740)](https://www.gao.gov/products/gao-27-108740). GAO. Oct 6, 2026. Reissued with revisions Oct 14, 2026.
