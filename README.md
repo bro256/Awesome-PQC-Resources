@@ -152,6 +152,7 @@ Drafts change quickly; check the datatracker for current status. Drafts that hav
 ## Migration Guides and Strategies
 
 ### Industry Roadmaps and Practitioner Guides
+- [Accelerating Meta's Migration to Post-Quantum Cryptography](https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/). Meta. Dec 21, 2026.
 - [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/). Microsoft. Dec 18, 2026.
 - [Accelerating PQC migration on AWS](https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/). AWS. Dec 16, 2026.
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography). Anthropic, OpenAI. Dec 5, 2026.
@@ -292,6 +293,7 @@ Government and regulator documents are under [Migration Guides and Strategies](#
 What is shipping in products and protocols. Libraries and code are under [Software, Tools, Libraries](#software-tools-libraries).
 
 ### Platforms, Services and Applications
+- [Securing Android's network connections for the quantum era](https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era). Google. Dec 29, 2026.
 - [Post-quantum security on Android: From hardware to applications](https://blog.google/security/post-quantum-security-on-android/). Google. Dec 10, 2026.
 - [Accelerating our post-quantum transition](https://blog.mozilla.org/en/mozilla/post-quantum-transition/). Mozilla. Dec 3, 2026.
 - [Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html). Microsoft. Nov 9, 2026.
@@ -336,6 +338,7 @@ What is shipping in products and protocols. Libraries and code are under [Softwa
 - [Keeping the Internet fast and secure: introducing Merkle Tree Certificates](https://blog.cloudflare.com/bootstrap-mtc/). Cloudflare.
 
 ### SSH
+- [OpenSSH 10.7 release notes](https://www.openssh.org/txt/release-10.7). OpenSSH. Dec 28, 2026.
 - [OpenSSH: post-quantum cryptography](https://www.openssh.org/pq.html). OpenSSH.
 
 ## Communities and Research Resources
